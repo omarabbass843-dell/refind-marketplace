@@ -1,4 +1,4 @@
-# Bidz
+# Refind
 
 A second-hand marketplace built as microservices: a Next.js frontend, one API gateway and eight NestJS services, each with its own MongoDB database.
 
