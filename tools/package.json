@@ -1,0 +1,12 @@
+{
+  "name": "bidz-tools",
+  "private": true,
+  "type": "module",
+  "description": "Screenshots and documents. Not part of the running system.",
+  "dependencies": {
+    "docx": "^9.5.0",
+    "marked": "^15.0.0",
+    "mermaid": "^11.4.0",
+    "playwright": "^1.49.0"
+  }
+}
